@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1-dev
+
+- Updated the worn Kinetic Boots texture with sharper metal panelling and a cyan ankle band.
+
 ## 0.2.0-dev
 
 - Added optional Momentum with separate control in air, water, on climbs, and while sprinting.

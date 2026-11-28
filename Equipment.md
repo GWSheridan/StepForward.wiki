@@ -6,6 +6,8 @@ Kinetic Boots provide two armour points, +0.9 step height, and +0.75 safe fall d
 
 Craft them from iron ingots, copper ingots, and a Kinetic Core. Copper ingots repair the boots. The recipe book unlocks when you obtain a core.
 
+![Kinetic Boots equipped on the Survival test course](images/kinetic-boots-equipped.png)
+
 ## Kinetic Core
 
 A Kinetic Core stores up to 50 KE. Hold it and sneak-use to transfer up to 10 KE from the player to the core. Use it while standing to return up to 10 KE, limited by your available capacity. The tooltip and item bar show the stored charge.
