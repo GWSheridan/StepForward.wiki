@@ -13,3 +13,5 @@
 - [[Dedicated Server Setup]]
 - [[Commands and Permissions]]
 - [[Accessibility Settings]]
+- [[Validation]]
+- [[Changelog]]

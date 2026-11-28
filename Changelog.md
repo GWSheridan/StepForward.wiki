@@ -1,0 +1,15 @@
+# Changelog
+
+## 0.2.0-dev
+
+- Added optional Momentum with separate control in air, water, on climbs, and while sprinting.
+- Added eight configurable movement abilities with server-side collision, cooldown, and equipment checks.
+- Added optional Kinetic Energy generation, reserves, saved balances, and ability costs.
+- Added Kinetic Boots and a portable Kinetic Core with craftable recipes.
+- Added a repeatable Survival playtest and Minecraft 1.21.1 dedicated server checks.
+
+## 0.1.0-dev
+
+- Added automatic Step Assist from first spawn and first-person camera smoothing.
+- Added saved world movement preferences, server policy synchronisation, and attribute diagnostics.
+- Set up Java 21 game builds for NeoForge, Forge, and Fabric.

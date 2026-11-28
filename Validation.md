@@ -1,0 +1,15 @@
+# Validation
+
+The `0.2.0-dev` test matrix used Minecraft Java Edition 1.21.1 and Temurin Java 21.0.12.1.
+
+| Loader | Version | Fresh integrated Survival world | Fresh localhost dedicated server |
+| --- | --- | --- | --- |
+| NeoForge | 21.1.268 | Passed | Passed |
+| Forge | 52.1.21 | Passed | Passed |
+| Fabric | Loader 0.20.1 and Fabric API 0.116.18+1.21.1 | Passed | Passed |
+
+On each loader, the integrated test walked onto a full block and slab with an empty inventory, climbed another full block while sprinting, stopped at a low ceiling, and sampled camera smoothing. It also tested external modifiers, boots breaking, and a Kinetic Core charge and discharge cycle. With the energy system enabled, a new player started at zero KE, earned KE along the route, and spent 6 KE on a Kinetic Dash sent by a registered key. The test checked the cooldown and saved balance.
+
+Each dedicated test started the packaged mod on an isolated localhost server. A fresh Survival client joined with an empty inventory, walked up a full block under the default policy, and held the same position on the client and server. These runs used the default disabled settings for Momentum, abilities, and Kinetic Energy.
+
+The shared test suite contains 28 automated cases for policy, attribute math, camera easing, Momentum, energy accounting, and ability configuration. See [[Apotheosis Compatibility]] for the separate combined NeoForge mod matrix, and the source README for the playable test command. [GitHub Actions](https://github.com/GWSheridan/StepForward/actions)
