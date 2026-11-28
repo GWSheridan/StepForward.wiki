@@ -14,6 +14,7 @@
 - [[Kinetic Calibration Station]]
 - [[Ascendant Assembly Station]]
 - [[Kinetic HUD]]
+- [[Kinetic Effects]]
 - [[Configuration Guide]]
 - [[Apotheosis Compatibility]]
 - [[Dedicated Server Setup]]

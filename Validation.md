@@ -1,5 +1,13 @@
 # Validation
 
+## 0.3.6-dev
+
+The Kinetic Effects playtest used fresh Minecraft 1.21.1 Survival worlds on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. The clients checked that a normal dash, Core charge, and Workbench install each produced one cue. Insufficient KE, dash cooldown, an empty Charger, a full Core, an empty Workbench, and a duplicate module produced no cue.
+
+The F7 settings were saved with dash volume at 30%, Charger volume at 63%, and Workbench volume at 42%. The client checked each sound's resulting playback volume. With Workbench muted and Reduced Effects enabled, a second install completed silently and a second dash played only its sound.
+
+Empty-inventory players stepped onto a full block in all three loaders with default world settings and on the dedicated server test route. The shared suite passed all 30 tests. [GitHub Actions build](https://github.com/GWSheridan/StepForward/actions/runs/46177904137)
+
 ## 0.3.5-dev
 
 The Kinetic HUD passed in integrated Survival worlds on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. A fresh player stepped up a full block with an empty inventory and zero KE on each loader.

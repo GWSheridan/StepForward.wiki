@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.6-dev
+
+- Added confirmation sounds and visuals for Kinetic Dash, charging a Core, and installing a Workbench module.
+- Added per-effect volume, mute, and Reduced Effects controls under F7.
+
 ## 0.3.5-dev
 
 - Added the optional Kinetic HUD with live KE, movement mode, and ability cooldowns.

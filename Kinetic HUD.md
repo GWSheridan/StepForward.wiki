@@ -15,3 +15,5 @@ Each player can choose one of four screen corners and a scale of 75%, 100%, 125%
 ![Kinetic HUD settings showing the four display options](images/kinetic-hud-settings.png)
 
 Preferences are stored in `config/stepforward-hud.properties` in your Minecraft instance. See [[Accessibility Settings]] for the separate camera smoothing preference.
+
+Open **Kinetic Effects** from the F7 screen to customise the dash, Charger, and Workbench cues. See [[Kinetic Effects]].
