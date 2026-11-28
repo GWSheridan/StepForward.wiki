@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4-dev
+
+- Added the Ascendant Assembly Station with craftable Ascendant Matrices and Ascendant Chestplates.
+- The Ascendant Chestplate reduces movement ability costs by 25% while worn.
+
 ## 0.3.3-dev
 
 - Added the Kinetic Calibration Station and its animated ImageGen textures.

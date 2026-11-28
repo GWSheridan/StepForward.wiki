@@ -17,3 +17,7 @@ A Kinetic Core stores up to 50 KE. Hold it and sneak-use to transfer up to 10 KE
 Craft a core from copper ingots, redstone, and an amethyst shard. Cores start empty. The recipe book unlocks when you obtain amethyst.
 
 Use a [[Kinetic Charger]] to fill a core from your available KE in one transfer.
+
+## Ascendant Chestplate
+
+This chest piece provides eight armour points and two armour toughness. It reduces movement ability costs by 25% when Kinetic Energy is enabled. See [[Ascendant Assembly Station]] for the recipe chain.

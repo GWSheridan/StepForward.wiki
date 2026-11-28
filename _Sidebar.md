@@ -12,6 +12,7 @@
 - [[Kinetic Charger]]
 - [[Momentum Analyser]]
 - [[Kinetic Calibration Station]]
+- [[Ascendant Assembly Station]]
 - [[Configuration Guide]]
 - [[Apotheosis Compatibility]]
 - [[Dedicated Server Setup]]

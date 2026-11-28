@@ -1,5 +1,13 @@
 # Validation
 
+## 0.3.4-dev
+
+The Ascendant Assembly Station passed the Survival crafting test on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. The test crafted the Energy Efficiency Module and station at a crafting table, placed the station, assembled the matrix from unordered ingredients, and used it to assemble the chestplate.
+
+The integrated tests checked the read-only preview, ingredient counts, collection when closing the menu, and real armour and toughness attributes. They verified that the equipped chestplate lowered a 6 KE ability to 4.5 KE.
+
+Fresh Survival players stepped onto a full block with empty inventories on all three loaders in integrated worlds and on packaged dedicated servers. The dedicated runs repeated the recipe chain and verified 8 armour points, 2 toughness, and 1.25 blocks of effective step height after equipping the chestplate. [GitHub Actions build](https://github.com/GWSheridan/StepForward/actions/runs/46171169204)
+
 ## 0.3.3-dev
 
 The Kinetic Calibration Station passed in integrated Survival worlds and on packaged dedicated servers for NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. Each test began with an empty-inventory player stepping up a full block.
