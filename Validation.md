@@ -1,5 +1,11 @@
 # Validation
 
+## 0.3.3-dev
+
+The Kinetic Calibration Station passed in integrated Survival worlds and on packaged dedicated servers for NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. Each test began with an empty-inventory player stepping up a full block.
+
+The test installed a Step Height module in two pairs of Kinetic Boots at the Workbench. One pair was calibrated to +0.00 and then +0.15. The Momentum Analyser reported 1.65 blocks for that pair and 1.75 blocks for the pair at the full +0.25 bonus. Removing and reinstalling the module restored the full bonus. The integrated tests also round-tripped the calibrated item through Minecraft's save format and checked its name, wear, and unrelated attribute. [GitHub Actions build](https://github.com/GWSheridan/StepForward/actions/runs/46153164387)
+
 ## 0.3.2-dev
 
 The Momentum Analyser passed its 60-tick Survival tests on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. A stationary sample reported zero speed and zero directional momentum. A walking sample showed matching speed and positive Z momentum, measured the KE credited during the run, and excluded a separate 7 KE transfer. The effective step height changed from 1.25 blocks with an empty inventory to 1.50 blocks with Kinetic Boots. The test also verified the crafting recipe and cancellation when a player teleports.

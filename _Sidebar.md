@@ -11,6 +11,7 @@
 - [[Kinetic Workbench]]
 - [[Kinetic Charger]]
 - [[Momentum Analyser]]
+- [[Kinetic Calibration Station]]
 - [[Configuration Guide]]
 - [[Apotheosis Compatibility]]
 - [[Dedicated Server Setup]]

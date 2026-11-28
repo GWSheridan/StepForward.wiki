@@ -17,6 +17,8 @@ The Kinetic Workbench installs removable upgrades on Kinetic Boots.
 
 Installation spends available player KE above the emergency reserve. With Kinetic Energy disabled, the module is the only installation cost. Removal returns the module for reuse and uses no KE.
 
+Use the [[Kinetic Calibration Station]] to set an installed Step Height module's bonus. A newly installed module supplies the full +0.25 blocks.
+
 ## Recipes
 
 Craft the Workbench in a 3×3 grid.

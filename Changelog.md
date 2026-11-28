@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.3-dev
+
+- Added the Kinetic Calibration Station and its animated ImageGen textures.
+- Each pair of Kinetic Boots can save an installed Step Height module's bonus from +0.00 to +0.25 blocks.
+
 ## 0.3.2-dev
 
 - Added the Momentum Analyser with three-second samples of average speed, directional momentum, generated KE, and effective step height.
