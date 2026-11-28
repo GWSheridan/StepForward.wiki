@@ -1,5 +1,13 @@
 # Validation
 
+## 0.3.5-dev
+
+The Kinetic HUD passed in integrated Survival worlds on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. A fresh player stepped up a full block with an empty inventory and zero KE on each loader.
+
+The HUD playtest checked an 80 KE capacity, a balance rising from 0 to 32.5 KE and falling to 26.5 KE after a dash, and a change from Adaptive to Precision. It verified that the server rejected a second dash during cooldown and that the countdown reached Ready. The test also used the F7 screen to save position, scale, reduced motion, and visibility, then checked the rendered gauge in each selected corner and verified that both Hide GUI and the HUD's own visibility option hid it.
+
+The packaged dedicated servers passed the same HUD playtest and an empty-inventory first-spawn climb on all three loaders. The shared suite passed all 29 tests, including saving and reading every HUD position and scale. [GitHub Actions build](https://github.com/GWSheridan/StepForward/actions/runs/46173404640)
+
 ## 0.3.4-dev
 
 The Ascendant Assembly Station passed the Survival crafting test on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. The test crafted the Energy Efficiency Module and station at a crafting table, placed the station, assembled the matrix from unordered ingredients, and used it to assemble the chestplate.

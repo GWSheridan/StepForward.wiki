@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.5-dev
+
+- Added the optional Kinetic HUD with live KE, movement mode, and ability cooldowns.
+- Added F7 settings for visibility, corner, scale, and reduced HUD motion.
+
 ## 0.3.4-dev
 
 - Added the Ascendant Assembly Station with craftable Ascendant Matrices and Ascendant Chestplates.

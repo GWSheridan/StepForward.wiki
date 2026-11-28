@@ -13,6 +13,7 @@
 - [[Momentum Analyser]]
 - [[Kinetic Calibration Station]]
 - [[Ascendant Assembly Station]]
+- [[Kinetic HUD]]
 - [[Configuration Guide]]
 - [[Apotheosis Compatibility]]
 - [[Dedicated Server Setup]]
