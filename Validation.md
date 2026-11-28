@@ -1,5 +1,11 @@
 # Validation
 
+## 0.3.2-dev
+
+The Momentum Analyser passed its 60-tick Survival tests on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. A stationary sample reported zero speed and zero directional momentum. A walking sample showed matching speed and positive Z momentum, measured the KE credited during the run, and excluded a separate 7 KE transfer. The effective step height changed from 1.25 blocks with an empty inventory to 1.50 blocks with Kinetic Boots. The test also verified the crafting recipe and cancellation when a player teleports.
+
+Fresh Survival players walked up a full block with empty inventories on all three loaders in integrated worlds and on packaged dedicated servers. The dedicated test read a movement sample with the default disabled settings for Momentum and Kinetic Energy. [GitHub Actions build](https://github.com/GWSheridan/StepForward/actions/runs/46151667887)
+
 ## 0.3.1-dev
 
 The Kinetic Charger passed on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. A fresh Survival player walked up a full block on each loader in an integrated world and on a dedicated server. The integrated tests also verified the recipe, the 50 KE capacity, the reserve, and item data serialization.

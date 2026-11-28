@@ -10,6 +10,7 @@
 - [[Equipment]]
 - [[Kinetic Workbench]]
 - [[Kinetic Charger]]
+- [[Momentum Analyser]]
 - [[Configuration Guide]]
 - [[Apotheosis Compatibility]]
 - [[Dedicated Server Setup]]

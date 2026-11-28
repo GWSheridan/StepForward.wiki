@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2-dev
+
+- Added the Momentum Analyser with three-second samples of average speed, directional momentum, generated KE, and effective step height.
+- Added its crafting recipe and animated ImageGen textures.
+
 ## 0.3.1-dev
 
 - Added the Kinetic Charger. It transfers available player KE into a Kinetic Core while preserving the emergency reserve.

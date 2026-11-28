@@ -16,3 +16,5 @@ Momentum starts disabled. Set `momentum.enabled=true` in the world's `serverconf
 | `momentum.landing-retention` | 0.82 |
 
 Higher acceleration, braking, and turning values respond faster. Modpacks can add blocks to the `stepforward:low_traction`, `stepforward:soft_surfaces`, and `stepforward:high_traction` block tags.
+
+Use the [[Momentum Analyser]] to compare average speed and directional movement over the same route.

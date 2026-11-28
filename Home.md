@@ -11,6 +11,7 @@ Step Forward gives Minecraft 1.21.1 players automatic Step Assist from the first
 | Try optional abilities and gear | [[Advanced Movement Abilities]] · [[Equipment]] |
 | Install modules on Kinetic Boots | [[Kinetic Workbench]] |
 | Charge a portable Kinetic Core | [[Kinetic Charger]] |
+| Measure movement and effective step height | [[Momentum Analyser]] |
 | Configure Kinetic Energy | [[Kinetic Energy]] |
 | Configure a world or server | [[Configuration Guide]] |
 | Inspect step-height modifiers | [[Commands and Permissions]] |
