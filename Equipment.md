@@ -15,3 +15,5 @@ Use the [[Kinetic Workbench]] to add Step Height, Impact Absorption, and Energy 
 A Kinetic Core stores up to 50 KE. Hold it and sneak-use to transfer up to 10 KE from the player to the core. Use it while standing to return up to 10 KE, limited by your available capacity. The tooltip and item bar show the stored charge.
 
 Craft a core from copper ingots, redstone, and an amethyst shard. Cores start empty. The recipe book unlocks when you obtain amethyst.
+
+Use a [[Kinetic Charger]] to fill a core from your available KE in one transfer.

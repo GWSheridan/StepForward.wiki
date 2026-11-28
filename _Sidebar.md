@@ -9,6 +9,7 @@
 - [[Kinetic Energy]]
 - [[Equipment]]
 - [[Kinetic Workbench]]
+- [[Kinetic Charger]]
 - [[Configuration Guide]]
 - [[Apotheosis Compatibility]]
 - [[Dedicated Server Setup]]

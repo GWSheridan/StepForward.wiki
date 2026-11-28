@@ -16,3 +16,5 @@ The server awards energy from actual displacement. Sprinting, climbing, swimming
 | `death-retention` | 0.5 |
 
 Emergency Braking can spend from the reserve. Other abilities and charging a Kinetic Core use the amount above that reserve. If equipment is required for generation, modpacks can extend the `stepforward:energy_generation_equipment` item tag. Basic Step Assist is free.
+
+Use the [[Kinetic Charger]] to move available KE into a portable 50 KE core.

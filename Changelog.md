@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1-dev
+
+- Added the Kinetic Charger. It transfers available player KE into a Kinetic Core while preserving the emergency reserve.
+- Added a charge meter, synchronized private input slots, and an animated ImageGen block texture.
+
 ## 0.3.0-dev
 
 - Added the Kinetic Workbench and craftable Step Height, Impact Absorption, and Energy Efficiency modules for Kinetic Boots.

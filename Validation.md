@@ -1,5 +1,11 @@
 # Validation
 
+## 0.3.1-dev
+
+The Kinetic Charger passed on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. A fresh Survival player walked up a full block on each loader in an integrated world and on a dedicated server. The integrated tests also verified the recipe, the 50 KE capacity, the reserve, and item data serialization.
+
+Two Survival clients used the same Charger on each packaged dedicated server. The sender transferred 40.321 KE and retained the configured 8 KE reserve. The receiver's own slot stayed unchanged, and the receiver picked up the charged core. After the server restarted, the same core held 40.321 KE, and using it credited 10 KE to the receiver. [GitHub Actions build](https://github.com/GWSheridan/StepForward/actions/runs/46148867561)
+
 ## 0.3.0-dev
 
 NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1 passed the integrated Survival test with the Workbench enabled and disabled. A fresh player started with an empty inventory, zero KE, and a 1.25-block step height. The route climbed a full block, a slab and uneven terrain, then sprinted up another full block.
