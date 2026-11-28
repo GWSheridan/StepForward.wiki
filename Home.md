@@ -1,5 +1,14 @@
 # Step Forward
 
-Step Forward gives Minecraft 1.21.1 players automatic Step Assist from first spawn. Walk or sprint onto full blocks with an empty inventory. The default step height is 1.25 blocks.
+Step Forward gives Minecraft 1.21.1 players automatic Step Assist from the first moment they enter a world. Walk or sprint toward a full block to step onto it with an empty inventory. The default step height is 1.25 blocks.
 
-Step Forward supports NeoForge, Forge, and Fabric. It was created and developed by **GWSHERIDAN** and is licensed under MIT.
+| I want to… | Where to start |
+| --- | --- |
+| Install Step Forward | [[Getting Started]] |
+| Learn how stepping works | [[Automatic Step Assist]] |
+| Choose a movement mode | [[Movement Modes]] |
+| Configure a world or server | [[Configuration Guide]] |
+| Inspect step-height modifiers | [[Commands and Permissions]] |
+| Reduce camera motion | [[Accessibility Settings]] |
+
+Step Forward supports Minecraft 1.21.1 on NeoForge, Forge, and Fabric. The project was created and developed by **GWSHERIDAN** and is licensed under MIT.
