@@ -6,6 +6,8 @@ Kinetic Boots provide two armour points, +0.9 step height, and +0.75 safe fall d
 
 Craft them from iron ingots, copper ingots, and a Kinetic Core. Copper ingots repair the boots. The recipe book unlocks when you obtain a core.
 
+Use the [[Kinetic Workbench]] to add Step Height, Impact Absorption, and Energy Efficiency modules.
+
 ![Kinetic Boots equipped on the Survival test course](images/kinetic-boots-equipped.png)
 
 ## Kinetic Core

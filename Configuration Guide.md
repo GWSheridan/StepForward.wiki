@@ -18,3 +18,5 @@ The server or single-player world creates `serverconfig/stepforward.properties` 
 Establish a step-height floor with `adaptive`. Use `additive` to add the difference between the target and vanilla step height to the external height. Use `capped` to keep that added assistance within the configured limit. A stronger external modifier remains effective. `independent` uses the floor in collision resolution directly and does not add an attribute modifier.
 
 If the attribute's modifiers cannot represent the desired value, Step Forward uses the collision calculation directly. Inspect the cause with `/stepforward conflicts`.
+
+Set `workbench.enabled=false` in the world's `serverconfig/stepforward-technology.properties` and run `/stepforward reload` to disable access to the [[Kinetic Workbench]]. The setting defaults to `true`. Installed modules keep their effects.

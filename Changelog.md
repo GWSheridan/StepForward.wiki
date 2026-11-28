@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0-dev
+
+- Added the Kinetic Workbench and craftable Step Height, Impact Absorption, and Energy Efficiency modules for Kinetic Boots.
+- Modules can be removed and reused. Installation spends available KE in worlds with Kinetic Energy enabled.
+- Added a server setting to enable or disable Workbench access.
+
 ## 0.2.1-dev
 
 - Updated the worn Kinetic Boots texture with sharper metal panelling and a cyan ankle band.

@@ -8,6 +8,7 @@
 - [[Advanced Movement Abilities]]
 - [[Kinetic Energy]]
 - [[Equipment]]
+- [[Kinetic Workbench]]
 - [[Configuration Guide]]
 - [[Apotheosis Compatibility]]
 - [[Dedicated Server Setup]]

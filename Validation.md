@@ -1,5 +1,15 @@
 # Validation
 
+## 0.3.0-dev
+
+NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1 passed the integrated Survival test with the Workbench enabled and disabled. A fresh player started with an empty inventory, zero KE, and a 1.25-block step height. The route climbed a full block, a slab and uneven terrain, then sprinted up another full block.
+
+On all three loaders the Workbench test validated the four recipes, all three upgrades and their effects, item serialization, module returns and the reserve-aware installation charges. It also checked that duplicate installs, insufficient KE and an occupied return slot leave the player's items intact.
+
+The packaged JARs passed the dedicated-server first-spawn test on all three loaders. Each fresh Survival client walked onto a full block with an empty inventory. The server confirmed the one-block climb. [GitHub Actions build](https://github.com/GWSheridan/StepForward/actions/runs/46146421589)
+
+## 0.2.0-dev
+
 The `0.2.0-dev` test matrix used Minecraft Java Edition 1.21.1 and Temurin Java 21.0.12.1.
 
 | Loader | Version | Fresh integrated Survival world | Fresh localhost dedicated server |
