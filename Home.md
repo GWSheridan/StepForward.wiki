@@ -7,6 +7,9 @@ Step Forward gives Minecraft 1.21.1 players automatic Step Assist from the first
 | Install Step Forward | [[Getting Started]] |
 | Learn how stepping works | [[Automatic Step Assist]] |
 | Choose a movement mode | [[Movement Modes]] |
+| Add acceleration and traction | [[Momentum Engine]] |
+| Try optional abilities and gear | [[Advanced Movement Abilities]] · [[Equipment]] |
+| Configure Kinetic Energy | [[Kinetic Energy]] |
 | Configure a world or server | [[Configuration Guide]] |
 | Inspect step-height modifiers | [[Commands and Permissions]] |
 | Reduce camera motion | [[Accessibility Settings]] |
