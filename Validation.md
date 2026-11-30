@@ -1,5 +1,19 @@
 # Validation
 
+## 0.4.13-alpha.1
+
+The three release JARs were tested with Java 21 and Minecraft 1.21.1. Each run used an isolated client and a loopback dedicated server with matching copies of the release JAR. The SHA-256 manifest identifies the tested files. [Release and checksums](https://github.com/GWSheridan/StepForward/releases/tag/v0.4.13-alpha.1)
+
+| Loader | Clean installation | Existing world and restart |
+| --- | --- | --- |
+| NeoForge 21.1.268 | Passed | Passed |
+| Forge 52.1.21 | Passed | Passed |
+| Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1 | Passed | Passed |
+
+New Survival players started with an empty inventory, zero KE, and the default 1.25-block step height. They walked up a full block without jumping. The server confirmed their landing position and zero KE. The clean Fabric profile used Fabric API as its only mod dependency.
+
+Each loader also reopened a copy of a world saved on 0.4.12-dev. The world retained its server-enforced movement policy, the player's 25 KE, a Core holding 42 KE, and 8.5 KE in the Charger buffer. Charging from the buffer brought the Core to 50 KE and left 0.5 KE in the buffer and 25 KE on the player. The new charge and remaining buffer survived a save, shutdown, and fresh client reconnect. The existing-world Fabric test installed Team Reborn Energy 4.1.0 on both sides.
+
 ## 0.3.6-dev
 
 The Kinetic Effects playtest used fresh Minecraft 1.21.1 Survival worlds on NeoForge 21.1.268, Forge 52.1.21, and Fabric Loader 0.20.1 with Fabric API 0.116.18+1.21.1. The clients checked that a normal dash, Core charge, and Workbench install each produced one cue. Insufficient KE, dash cooldown, an empty Charger, a full Core, an empty Workbench, and a duplicate module produced no cue.

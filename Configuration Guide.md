@@ -20,3 +20,7 @@ Establish a step-height floor with `adaptive`. Use `additive` to add the differe
 If the attribute's modifiers cannot represent the desired value, Step Forward uses the collision calculation directly. Inspect the cause with `/stepforward conflicts`.
 
 Set `workbench.enabled=false` in the world's `serverconfig/stepforward-technology.properties` and run `/stepforward reload` to disable access to the [[Kinetic Workbench]]. The setting defaults to `true`. Installed modules keep their effects.
+
+## World presets and technology
+
+Operators can set the world preset to Classic, Vanilla Plus, or Technology with the /stepforward preset command. Existing explicit settings take precedence over preset defaults. The world can enable or disable access to individual stations and equipment features. [[Modpack Support]]

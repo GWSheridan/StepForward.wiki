@@ -22,3 +22,7 @@ The Charger requires Kinetic Energy to be enabled in the world's `serverconfig/s
 | Polished Deepslate | Polished Deepslate | Polished Deepslate |
 
 The recipe book unlocks when you obtain a Kinetic Core.
+
+## Optional external power
+
+Pack authors can enable an external input buffer in the world configuration. Choose **Use external** to fill a Core from that buffer while preserving your player KE. NeoForge and Forge accept Forge Energy. Fabric uses Team Reborn Energy when the API is installed on both the server and clients. [[Modpack Support]]

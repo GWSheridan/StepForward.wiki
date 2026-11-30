@@ -16,6 +16,7 @@
 - [[Kinetic HUD]]
 - [[Kinetic Effects]]
 - [[Configuration Guide]]
+- [[Modpack Support]]
 - [[Apotheosis Compatibility]]
 - [[Dedicated Server Setup]]
 - [[Commands and Permissions]]

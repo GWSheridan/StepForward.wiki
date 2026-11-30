@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.13-alpha.1
+
+First public Minecraft Java Edition 1.21.1 alpha for NeoForge, Forge, and Fabric. [Downloads, checksums, and release notes](https://github.com/GWSheridan/StepForward/releases/tag/v0.4.13-alpha.1)
+
+- Adds datapack-controlled Assembly Station recipes, ingredient tags, and Workbench upgrades since the previous documented development build.
+- Adds Classic, Vanilla Plus, and Technology world presets. Explicit overrides keep precedence when the preset changes.
+- Adds the read-only Developer API and Momentum surface hook, with optional NeoForge KubeJS support.
+- Adds optional JEI, REI, EMI, CraftTweaker, FTB Quests, Curios, Accessories, and Trinkets support where available. [[Modpack Support]]
+- Adds opt-in external Charger power on all three loaders. Fabric uses Team Reborn Energy.
+- Packages the CC0 sound credits with the mod. [[Kinetic Effects]]
+
 ## 0.3.6-dev
 
 - Added confirmation sounds and visuals for Kinetic Dash, charging a Core, and installing a Workbench module.
